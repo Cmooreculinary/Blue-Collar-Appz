@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Env files
+.env
+.env.local
+.env.production
+
+# Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts
+*.local

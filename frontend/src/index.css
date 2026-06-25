@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0D0D0D;
+    color: #F5F5F5;
+    font-family: 'DM Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #EC5B13;
+    color: #0D0D0D;
+  }
+
+  :focus-visible {
+    outline: 2px solid #EC5B13;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .grain {
+    position: relative;
+  }
+
+  .grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 300px 300px;
+    opacity: 0.045;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .hairline {
+    border: 1px solid #2A2A2A;
+  }
+
+  .hairline-t {
+    border-top: 1px solid #2A2A2A;
+  }
+
+  .hairline-b {
+    border-bottom: 1px solid #2A2A2A;
+  }
+
+  .card-hover {
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .card-hover:hover {
+    border-color: #EC5B13;
+    transform: translateY(-2px);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+
+    .animate-pulse-amber,
+    .animate-ignite,
+    .animate-fade-up,
+    .animate-flare {
+      animation: none !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-display {
+    font-family: 'Bebas Neue', Impact, sans-serif;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
