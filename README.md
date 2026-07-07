@@ -1,5 +1,15 @@
 # Blue Collar Apps Co. — Showcase App
 
+> Status: RETIRED / SALVAGE ONLY
+>
+> This repo is no longer the active Blue Collar Apps website. The active public
+> website is `Cmooreculinary/Blue-Collar-Apps-Founders`. The canonical umbrella
+> story and catalog live in `Cmooreculinary/BCA-OS` under `catalog/`.
+>
+> Keep this repo only long enough to salvage useful pieces:
+> product catalog API, lead capture, waitlist endpoint, product-detail routing,
+> and any founder/about copy worth migrating.
+
 > "There has to be a better way." — Operator-built hospitality software, from the trench.
 
 Full-stack company showcase: React/TypeScript/Vite frontend + FastAPI/MongoDB backend.
